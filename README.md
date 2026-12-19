@@ -53,8 +53,7 @@ To grow as a Software Engineer, explore emerging technologies, and build innovat
 ## 🤝 Connect With Me
 
 - GitHub: [@weerasinghesihilel](https://github.com/weerasinghesihilel)
-- LinkedIn: Add your LinkedIn profile here
-
+- LinkedIn: https://www.linkedin.com/in/priyasara-sihilel-weerasinghe-a599112b8?utm_source=share_via&utm_content=profile&utm_medium=member_ios
 ---
 
 ⭐ Thanks for visiting my profile!
