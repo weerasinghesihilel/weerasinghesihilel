@@ -1,16 +1,60 @@
-## Hi there 👋
 
-<!--
-**weerasinghesihilel/weerasinghesihilel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Priyasara Sihilel Weerasinghe 👋
 
-Here are some ideas to get you started:
+### Aspiring Software Engineer | AI & Cloud Computing Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile! I'm passionate about technology, software development, Artificial Intelligence, Cloud Computing, and Networking.
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 Studying Advanced AI & Software Engineering
+- 🌱 Exploring Artificial Intelligence and Software Development
+- ☁️ Interested in Cloud Computing and Microsoft Azure
+- 🌐 Learning Computer Networking and Cybersecurity
+- 💡 Interested in building practical technology solutions
+- 🚀 Working on real-world academic software projects
+
+## 🛠️ Areas of Interest
+
+- Artificial Intelligence & Machine Learning
+- Software Engineering
+- Cloud Computing
+- Computer Networking
+- Cybersecurity
+- Web Development
+
+## 📚 Currently Learning
+
+- Python Programming
+- AI & Machine Learning
+- Microsoft Azure
+- Network Engineering
+- Software Development
+
+## 🚀 Featured Project
+
+### WaterLeak SL
+An AI-powered water leakage reporting and smart prioritization system.
+
+- Citizen reporting system
+- AI-powered photo analysis
+- Smart incident prioritization
+- Staff management dashboard
+- Location-based leak detection
+
+**My Contribution:** Staff App, Notifications and Testing (M7).
+
+## 🎯 My Goals
+
+To grow as a Software Engineer, explore emerging technologies, and build innovative solutions that solve real-world problems.
+
+## 🤝 Connect With Me
+
+- GitHub: [@weerasinghesihilel](https://github.com/weerasinghesihilel)
+- LinkedIn: Add your LinkedIn profile here
+
+---
+
+⭐ Thanks for visiting my profile!
